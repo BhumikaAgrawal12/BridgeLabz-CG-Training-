@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class problem7 {
+public class HotelRoomTariff {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 

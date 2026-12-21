@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class problem6 {
+public class QuadraticEquationRoots{
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
