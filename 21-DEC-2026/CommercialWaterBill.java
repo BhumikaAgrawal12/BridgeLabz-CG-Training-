@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class CommercialWaterBill {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-
+        System.out.println("Enter Water Usage (in cubic meters):");
         double usage = sc.nextDouble();
         double usageCharge;
 

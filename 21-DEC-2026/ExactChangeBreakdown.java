@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class ExactChangeBreakdown {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-
+        System.out.println("Enter Amount Paid and Fare (in Rs):");
         int paid = sc.nextInt();
         int fare = sc.nextInt();
 

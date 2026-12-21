@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class AccessRightsChecker {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-
+        System.out.println("Enter Access Rights Code (0-7):");
         int code = sc.nextInt();
         int temp = code;
 
