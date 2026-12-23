@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class AnnuancTax {
+public class AnnualIncTax {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Annual Taxable Income: Rs ");
